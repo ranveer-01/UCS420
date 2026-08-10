@@ -1,0 +1,5 @@
+a = "hello"
+b = "world" 
+c = " !"
+d = a + " " + b + c
+print (d)

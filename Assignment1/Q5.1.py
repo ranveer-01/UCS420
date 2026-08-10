@@ -1,0 +1,5 @@
+a = int(input("Enter a number: "))
+b = int(input("Enter another number: "))
+c = int(input("Enter another number: "))
+max_num = max(a, b, c)
+print("The maximum number is:", max_num)
